@@ -1,3 +1,9 @@
+eshare-newline-dongle (1.3) jammy; urgency=medium
+
+  * Removed newline text from banner and epi and zmd description
+  
+ -- Juan Ramon Pelegrina <juapesai@hotmail.com>  Wed, 16 Dec 2026 12:29:10 +0100
+
 eshare-newline-dongle (1.2) jammy; urgency=medium
 
   * Added zero installer
